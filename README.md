@@ -1,273 +1,323 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                              HEADER                                        -->
+<!--                           HERO HEADER BANNER                               -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<a href="https://umidjon.dev">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=260&section=header&text=Umidjon%20Gafforov&fontSize=68&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20TypeScript%20Product%20Engineer&descAlignY=58&descSize=18&stroke=ffffff&strokeWidth=1" width="100%" alt="header"/>
+</a>
 
 <div align="center">
 
-### Hi, I'm Umidjon 👋
+<a href="https://umidjon.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=46&lines=Hi%2C+I%27m+Umidjon+%F0%9F%91%8B;Full-Stack+%26+Mobile+Developer+from+Tashkent;I+ship+whole+products+alone+%E2%80%94+backend%2C+web%2C+mobile;From+the+first+commit+to+the+store+release" alt="Typing" />
+</a>
 
-Full-stack TypeScript developer, building mobile, web and backend products end-to-end.<br/>
-I ship whole products alone — backend, web and mobile, from the first commit to the store release.
+<br/>
+
+<a href="https://umidjon.dev"><img src="https://img.shields.io/badge/Portfolio-umidjon.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B0B10"/></a>
+<a href="mailto:umidjongafforov844@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0B10"/></a>
+<a href="https://t.me/umidjon_developer"><img src="https://img.shields.io/badge/Telegram-DM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0B10"/></a>
+<a href="https://www.linkedin.com/in/umidjon-gafforov-8b151b325"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0B10"/></a>
+<a href="https://instagram.com/umidjon_developer"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0B10"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=umidjon-devvloper&color=7C3AED&style=flat-square&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/umidjon-devvloper?label=FOLLOWERS&style=flat-square&color=A78BFA&labelColor=0B0B10"/>
+<img src="https://img.shields.io/badge/STATUS-Available_for_work-22C55E?style=flat-square&labelColor=0B0B10"/>
+<img src="https://img.shields.io/badge/Response-%3C24h-F59E0B?style=flat-square&labelColor=0B0B10"/>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                               ABOUT ME                                     -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+I'm a **Full-Stack & Mobile Developer** based in **Tashkent, Uzbekistan 🇺🇿**, with **3+ years** of experience turning ideas into fast, scalable, production-grade products — shipped end-to-end across **iOS, Android and Web**.
+
+- 🚀 Currently building **production mobile & web apps** for Uzbek and international clients
+- 🧠 Deep focus on **backend architecture**, **clean code** and **premium UI/UX**
+- 📱 **7 apps live** in the App Store and Google Play, all shipped solo
+- 🏆 **AI hackathons** participant · **UZ Combinator** alumni
+- 🌐 Speaks **Uzbek · Russian · English**
+- ⚡ Replies within **24 hours**
+
+</td>
+<td width="45%" valign="top">
+
+```ts
+const umidjon = {
+  role:        "Full-Stack & Mobile Dev",
+  location:    "Tashkent 🇺🇿 · Remote 🌍",
+  experience:  "3+ years",
+  frontend:    ["Next.js", "React", "Tailwind"],
+  mobile:      ["React Native", "Expo"],
+  backend:     ["NestJS", "Node.js", "Prisma"],
+  databases:   ["PostgreSQL", "MongoDB", "Redis"],
+  shipped:     7,
+  stores:      ["App Store", "Google Play"],
+  available:   true,
+};
+```
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                          FEATURED PROJECT                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 🏆 Featured Project
+
+<table width="100%">
+<tr>
+<td width="25%" align="center" valign="middle">
+
+<img src="assets/apps/zapchasty.png" width="140" alt="Zapchasty"/>
+
+<br/><br/>
+
+<a href="https://apps.apple.com/us/app/zapchasty/id6789631906"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.zapchasty.zapchasty"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
+<a href="https://zapchasty.uz"><img src="https://img.shields.io/badge/Visit-zapchasty.uz-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+
+</td>
+<td width="75%" valign="top">
+
+### Zapchasty — Auto Spare Parts Marketplace
+
+> **Flagship product.** A full marketplace for auto spare parts in Uzbekistan — catalog, smart search, orders, chat and seller tools, shipping **iOS, Android and web** from a single TypeScript codebase.
+
+**What's inside:**
+- 🛒 Buyer app: catalog, filters, cart, orders, delivery tracking
+- 🏪 Seller dashboard: inventory, orders, analytics, chat
+- ⚙️ NestJS backend: auth, payments, search, notifications
+- 📱 React Native (Expo) apps for iOS & Android
+- 🌐 Next.js public web + admin panel
+- 🧠 Postgres + Prisma + Redis cache
+
+<br/>
+
+<img src="https://img.shields.io/badge/Platforms-iOS%20%C2%B7%20Android%20%C2%B7%20Web-A78BFA?style=flat-square&labelColor=0B0B10"/>
+<img src="https://img.shields.io/badge/Stack-TypeScript-3178C6?style=flat-square&labelColor=0B0B10&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shipped-Solo-22C55E?style=flat-square&labelColor=0B0B10"/>
+<img src="https://img.shields.io/badge/Status-Live_in_production-0EA5E9?style=flat-square&labelColor=0B0B10"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                               APPS GRID                                    -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 📱 Shipped Apps — Tap to open the store
+
+<table width="100%">
+<tr>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/zapchasty/id6789631906">
+<img src="assets/apps/zapchasty.png" width="88" alt="Zapchasty"/>
+</a>
+<br/><br/><b>Zapchasty</b>
+<br/><sub>Auto parts marketplace</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/zapchasty/id6789631906"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.zapchasty.zapchasty"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+<a href="https://zapchasty.uz"><img src="https://img.shields.io/badge/Web-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/24-31/id6825178745">
+<img src="assets/apps/2431.png" width="88" alt="24:31"/>
+</a>
+<br/><br/><b>24:31</b>
+<br/><sub>Lifestyle & prayer app</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/24-31/id6825178745"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=uz.hijab.app"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+<a href="https://www.2431.uz/"><img src="https://img.shields.io/badge/Web-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/looksave/id6813230137">
+<img src="assets/apps/looksave.png" width="88" alt="LookSave"/>
+</a>
+<br/><br/><b>LookSave</b>
+<br/><sub>Style saver & wardrobe</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/looksave/id6813230137"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.looksave.looksave"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+<a href="https://www.looksave.uz/"><img src="https://img.shields.io/badge/Web-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/ol-sot/id6766773111">
+<img src="assets/apps/olsot.png" width="88" alt="Ol.sot"/>
+</a>
+<br/><br/><b>Ol.sot</b>
+<br/><sub>Buy & sell marketplace</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/ol-sot/id6766773111"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.olsot.app"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/sushi-time/id6783957410">
+<img src="assets/apps/sushitime.png" width="88" alt="Sushi Time"/>
+</a>
+<br/><br/><b>Sushi Time</b>
+<br/><sub>Food ordering app</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/sushi-time/id6783957410"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.sushitime.app"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+<a href="https://sushitimetr.com/"><img src="https://img.shields.io/badge/Web-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<a href="https://apps.apple.com/us/app/chinora-school/id6764380123">
+<img src="assets/apps/chinara.png" width="88" alt="Chinora School"/>
+</a>
+<br/><br/><b>Chinora School</b>
+<br/><sub>School management</sub>
+<br/><br/>
+<a href="https://apps.apple.com/us/app/chinora-school/id6764380123"><img src="https://img.shields.io/badge/iOS-000?style=flat-square&logo=apple&logoColor=white"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.chinara.chinora"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/></a>
+</td>
+<td align="center" width="14.28%">
+<img src="assets/apps/likelogo.png" width="88" alt="LikeLogo"/>
+<br/><br/><b>LikeLogo</b>
+<br/><sub>Logo generator</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/In_progress-F59E0B?style=flat-square"/>
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                              GITHUB STATS                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/umidjon-devvloper">
+  <img src="https://github-readme-stats.vercel.app/api?username=umidjon-devvloper&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0B10&title_color=A78BFA&icon_color=7C3AED&text_color=E5E7EB&count_private=true" height="180"/>
+  <img src="https://streak-stats.demolab.com?user=umidjon-devvloper&theme=tokyonight&hide_border=true&background=0B0B10&stroke=0B0B10&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" height="180"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/umidjon-devvloper">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umidjon-devvloper&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0B10&title_color=A78BFA&text_color=E5E7EB&langs_count=10" height="170"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=umidjon-devvloper&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=4&row=2" height="170"/>
+</a>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umidjon-devvloper&theme=tokyo-night&hide_border=true&bg_color=0B0B10&color=A78BFA&line=7C3AED&point=ffffff&area=true&area_color=7C3AED" width="98%"/>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                               TECH STACK                                   -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages & Core
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,python,bash&theme=dark" height="48"/>
+
+### Frontend & Mobile
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,tailwind,sass&theme=dark" height="48"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,androidstudio,apple,figma&theme=dark" height="48"/>
+
+### Backend & APIs
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,graphql,prisma&theme=dark" height="48"/>
+
+### Databases & Cache
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase&theme=dark" height="48"/>
+
+### DevOps & Tools
+<img src="https://skillicons.dev/icons?i=docker,vercel,aws,git,github,vscode&theme=dark" height="48"/>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                          WHAT I CAN BUILD                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 🚀 What I Build For Clients
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue&theme=dark" height="44"/>
+<h3>🌐 Web Platforms</h3>
+<sub>SaaS dashboards, marketplaces, landing pages, admin panels — SEO-ready, blazing fast, pixel-perfect.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=react,androidstudio,apple&theme=dark" height="44"/>
+<h3>📱 Mobile Apps</h3>
+<sub>Cross-platform iOS & Android apps with React Native / Expo — App Store & Play Store ready.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres&theme=dark" height="44"/>
+<h3>⚙️ Backend & APIs</h3>
+<sub>Scalable REST & GraphQL APIs, auth, payments, realtime, background jobs and cloud deployment.</sub>
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!--                               CONTACT                                      -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 💬 Let's Build Something
+
+<div align="center">
+
+<sub>Have a product idea? Need a solo engineer who ships end-to-end?</sub><br/>
+<sub>I'm open for **freelance** and **long-term** work — remote-friendly, usually reply within 24 hours.</sub>
+
+<br/><br/>
+
+<a href="https://umidjon.dev"><img src="https://img.shields.io/badge/🌐_umidjon.dev-7C3AED?style=for-the-badge&labelColor=0B0B10" height="38"/></a>
+<a href="mailto:umidjongafforov844@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-EA4335?style=for-the-badge&labelColor=0B0B10" height="38"/></a>
+<a href="https://t.me/umidjon_developer"><img src="https://img.shields.io/badge/📞_Telegram-26A5E4?style=for-the-badge&labelColor=0B0B10" height="38"/></a>
+<a href="https://www.linkedin.com/in/umidjon-gafforov-8b151b325"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&labelColor=0B0B10" height="38"/></a>
+<a href="https://instagram.com/umidjon_developer"><img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge&labelColor=0B0B10" height="38"/></a>
 
 </div>
 
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                   FEATURED PROJECT  +  ABOUT ME                            -->
+<!--                               FOOTER BANNER                                -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-<table width="100%">
-<tr>
-<td width="62%" valign="top">
-
-<table width="100%">
-<tr>
-<td width="80" valign="middle">
-<img src="assets/apps/zapchasty.png" width="64" alt="Zapchasty"/>
-</td>
-<td valign="middle">
-
-### Zapchasty
-<sub>by **Umidjon** · built solo</sub>
-
-</td>
-<td align="right" valign="top">
-<a href="https://zapchasty.uz"><sub>zapchasty.uz ↗</sub></a>
-</td>
-</tr>
-</table>
-
-Marketplace for auto spare parts in Uzbekistan — catalog, search, orders and seller tools, shipping to iOS, Android and the web from one TypeScript codebase.
-
-<sub>**Web** · **iOS** · **Android**</sub><br/>
-<sub>3 platforms · one TypeScript stack · shipped end-to-end</sub>
-
-<a href="https://apps.apple.com/us/app/zapchasty/id6789631906"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="28"/></a>
-<a href="https://play.google.com/store/apps/details?id=com.zapchasty.zapchasty"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" height="28"/></a>
-<a href="https://zapchasty.uz"><img src="https://img.shields.io/badge/Web-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" height="28"/></a>
-
-</td>
-<td width="38%" valign="top">
-
-<table width="100%">
-<tr>
-<td align="center">
-<img src="https://avatars.githubusercontent.com/u/191451615?v=4" width="56" style="border-radius:12px"/>
-</td>
-</tr>
-</table>
-
-<sub>**FULL-STACK · MOBILE**</sub>
-
-### Umidjon Gafforov
-<sub>Developer · Tashkent 🇺🇿</sub>
-
-Full-stack TypeScript dev building web, iOS and Android products for local and international clients, end-to-end.
-
-<kbd> Web apps </kbd> <kbd> Mobile </kbd>
-<kbd> Backend & API </kbd> <kbd> UI / UX </kbd>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                               STATS                                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<table width="100%">
-<tr>
-<td width="25%" align="center">
-
-<sub>GITHUB</sub>
-
-### 2,300+
-<sub>contributions this year</sub>
-
-</td>
-<td width="25%" align="center">
-
-<sub>SHIPPED</sub>
-
-### 7
-<sub>products in production</sub>
-
-</td>
-<td width="25%" align="center">
-
-<sub>PLATFORMS</sub>
-
-### iOS · Android · Web
-<sub>one TypeScript stack</sub>
-
-</td>
-<td width="25%" align="center">
-
-<sub>EXPERIENCE</sub>
-
-### 3+
-<sub>years building products</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                           MOBILE APPS GRID                                 -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<sub>**MOBILE APPS · TAP TO OPEN IN THE STORE**</sub>
-
-<table width="100%">
-<tr>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/zapchasty/id6789631906">
-<img src="assets/apps/zapchasty.png" width="64" alt="Zapchasty"/>
-</a>
-<br/><sub>**Zapchasty**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/24-31/id6825178745">
-<img src="assets/apps/2431.png" width="64" alt="24:31"/>
-</a>
-<br/><sub>**24:31**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/looksave/id6813230137">
-<img src="assets/apps/looksave.png" width="64" alt="LookSave"/>
-</a>
-<br/><sub>**LookSave**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/ol-sot/id6766773111">
-<img src="assets/apps/olsot.png" width="64" alt="Ol.sot"/>
-</a>
-<br/><sub>**Ol.sot**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/sushi-time/id6783957410">
-<img src="assets/apps/sushitime.png" width="64" alt="Sushi Time"/>
-</a>
-<br/><sub>**Sushi Time**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<a href="https://apps.apple.com/us/app/chinora-school/id6764380123">
-<img src="assets/apps/chinara.png" width="64" alt="Chinora School"/>
-</a>
-<br/><sub>**Chinora School**</sub>
-<br/><sub>App Store · Play</sub>
-</td>
-<td align="center" width="14.28%">
-<img src="assets/apps/likelogo.png" width="64" alt="LikeLogo"/>
-<br/><sub>**LikeLogo**</sub>
-<br/><sub>In progress</sub>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><sub>All links per app</sub></summary>
-
-- **Zapchasty** — [App Store](https://apps.apple.com/us/app/zapchasty/id6789631906) · [Google Play](https://play.google.com/store/apps/details?id=com.zapchasty.zapchasty) · [zapchasty.uz](https://zapchasty.uz)
-- **24:31** — [App Store](https://apps.apple.com/us/app/24-31/id6825178745) · [Google Play](https://play.google.com/store/apps/details?id=uz.hijab.app) · [2431.uz](https://www.2431.uz/)
-- **LookSave** — [App Store](https://apps.apple.com/us/app/looksave/id6813230137) · [Google Play](https://play.google.com/store/apps/details?id=com.looksave.looksave) · [looksave.uz](https://www.looksave.uz/)
-- **Ol.sot** — [App Store](https://apps.apple.com/us/app/ol-sot/id6766773111) · [Google Play](https://play.google.com/store/apps/details?id=com.olsot.app)
-- **Sushi Time** — [App Store](https://apps.apple.com/us/app/sushi-time/id6783957410) · [Google Play](https://play.google.com/store/apps/details?id=com.sushitime.app) · [sushitimetr.com](https://sushitimetr.com/)
-- **Chinora School** — [App Store](https://apps.apple.com/us/app/chinora-school/id6764380123) · [Google Play](https://play.google.com/store/apps/details?id=com.chinara.chinora)
-- **LikeLogo** — In progress (web · iOS · Android)
-
-</details>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                               STACK                                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<sub>**STACK**</sub>
-
-<p>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                           SOCIAL NETWORKS                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<sub>**SOCIAL NETWORKS**</sub>
-
-<p>
-<a href="https://t.me/umidjon_developer"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://instagram.com/umidjon_developer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/umidjon-gafforov-8b151b325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/umidjon-devvloper"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!--                                FOOTER                                      -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<table width="100%">
-<tr>
-<td width="40%" valign="middle">
-
-<img src="https://avatars.githubusercontent.com/u/191451615?v=4" width="44" align="left" style="margin-right:12px"/>
-
-**Umidjon Gafforov**<br/>
-<sub>Full-stack developer</sub>
-
-</td>
-<td align="center" valign="middle">
-<a href="https://umidjon.dev"><sub>🌐 umidjon.dev</sub></a>
-</td>
-<td align="center" valign="middle">
-<a href="mailto:umidjongafforov844@gmail.com"><sub>✉️ umidjongafforov844@gmail.com</sub></a>
-</td>
-<td align="center" valign="middle">
-<a href="https://t.me/umidjon_developer"><sub>📞 Telegram DM</sub></a>
-</td>
-</tr>
-</table>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=28&fontColor=ffffff&fontAlignY=65&animation=twinkling" width="100%"/>
 
 <div align="center">
-<sub>Most of my code belongs to clients or is private. Happy to walk through the architecture on a call.</sub>
+<sub>Most of my code belongs to clients and is private. Happy to walk through the architecture on a call.</sub>
 </div>
